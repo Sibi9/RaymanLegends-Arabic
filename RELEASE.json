@@ -1,0 +1,14 @@
+{
+ "package": "Rayman Legends Arabic localization",
+ "version": "1.0",
+ "game_sha256_original_loc8": "1320f7fd12840d1928c51511d3b6ce6119335c1a5b7d97c912b9f5779641df4d",
+ "files_sha256": {
+  "font02.tfn.ckd": "a2552a24709d62bbbe627b8697a1d824da6aca384dddf4e17555b1b2771eb009",
+  "font02_0.tga.ckd": "93e67c67253413e1589f9d17b4e6cd959786d76cee8a2cec528ed10f59058a0d",
+  "fonteffectpresets.isg.ckd": "72b27e7e58547d5dac826f531ad6fc6fa391bcca990ccd08868be015179fd125",
+  "localisation.loc8": "a5807e146402b9fb9e18905d357407650887252af6fe4ab16a7e8e16a129e32e",
+  "cine_gameintro.srt": "6eba7a582eae21eb9ad492ed6bce2c9d4141f62d21f9837fe3dba18e86d8cbc7"
+ },
+ "strings_translated": 1713,
+ "note": "Requires Rayman Legends PC. Arabic occupies the Finnish (16) language slot; installer backs up touched files to _arabic_backup and sets codex.ini Language=finnish when present, plus cmdline.txt with language=16 as fallback."
+}
